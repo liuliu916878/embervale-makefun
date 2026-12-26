@@ -1,5 +1,12 @@
 # Embervale — The Sunshard Trail
 
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/liuliu916878/embervale-makefun/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/liuliu916878/embervale-makefun/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
+Entered in [Make the best open world game](https://make.fun/bounty/best-open-world-game-20261224-0000) on [make.fun](https://make.fun).
+
+
 A complete, original open-world adventure that runs offline in a desktop
 browser from a single static file. Built for the make.fun bounty
 “Make the best open world game”
