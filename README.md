@@ -10,15 +10,9 @@ Entered in [Make the best open world game](https://make.fun/bounty/best-open-wor
 A complete, original open-world adventure that runs offline in a desktop
 browser from a single static file. Built for the make.fun bounty
 “Make the best open world game”
-(`best-open-world-game-20261224-0000`, $175, 50 paid places,
+(`best-open-world-game-20261224-0000`,
 entries close 2026-12-27 08:00 Asia/Shanghai).
 
-> Pre-submission note: before publishing, add the make.fun README badges
-> with the real repository owner/name, set the GitHub About (homepage =
-> bounty page, topic `makefun`), copy `vendor/makefun-game.ts` unchanged
-> from the official kit and switch `main.ts` to its `buildDossier`, and
-> bundle the AI transcripts. None of that has been done yet — this folder
-> is the local entry awaiting confirmation.
 
 ## The game
 
